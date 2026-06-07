@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://best-iptv-sub.github.io/best-free-alternatives-to-m3u4u-for-iptv-editor/sitemap.xml
